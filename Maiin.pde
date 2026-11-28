@@ -1,9 +1,11 @@
 Word word;
-
+PFont myFont;
 int state;  // this program has two states so far
 
 void setup() {
   size(600, 600);
+  myFont = createFont("DejaVu Sans Mono", 32);
+  textFont(myFont);
   word = new Word("Epic", width/2, height/2);
   
   state = 0;  // the initial stat is 0

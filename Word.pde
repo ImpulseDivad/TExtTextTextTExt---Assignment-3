@@ -2,28 +2,26 @@ class Word {
   
  String myWord;
  float xPosition, yPosition;
- float angle;
  Letter [] letters;
- 
+int letteroffset = 200;
  Word (String word, float xPosition, float yPosition) {
     myWord = word;
     this.xPosition = xPosition;
     this.yPosition = yPosition;
-    angle = random (2 * PI);
     letters = new Letter [myWord.length()];
     
     // split te word in an array of the individual letters
     for(int i = 0; i< letters.length; i++) {
-      letters[i] = new Letter (myWord.charAt(i), random(20, width-20), random(20,height-20));
+      letters[i] = new Letter (myWord.charAt(i), width/2 + i * 20 - 50, height/2);
     }
  }
  
  void drawWord(){
    pushMatrix();
    translate(xPosition, yPosition);
-   rotate(angle); 
    fill(200,10,200);
    textSize(35);
+   textAlign(CENTER, BOTTOM);
    text(myWord, 0,0);
    popMatrix();
  }
@@ -33,10 +31,17 @@ class Word {
       letters[i].drawLetter();
     } 
  }
- 
+ void letterFall() {
+  for (int i = 0; i < letters.length; i++) {
+    yPosition += random(1, 5);
+    xPosition += random(-2, 2);
+  }
+ }
  
  void updateWord(){
-   // anything changing position and rotation
+  for(int i = 0; i< letters.length; i++) {
+      letters[i].updateLetter();
+    }
  }
  
  

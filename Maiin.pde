@@ -27,6 +27,7 @@ void draw() {
     word.drawWord();
     break;
   case 1:
+    myEnvelope.isOpen = true;
     word.drawLetters();
     for (Letter letter : word.letters) {
       letter.updateLetter();

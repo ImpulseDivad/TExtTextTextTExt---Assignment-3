@@ -1,11 +1,10 @@
-class textfile {
-    //load in text from text.txt
-String [] storelines = loadStrings("text.txt");
-
-//store all text in one big string
-String storetext = join(storelines, " ");
-
-//seperate on " " for having every word apart
-String [] storestrings = split(storetext, " ");
-
+class textfile_gret {
+  String[] storelines = loadStrings("text.txt"); // load  text from text.txt
+  String storetext = join(storelines, " "); //store all text in one big string
+  void displayText() { 
+    textSize(24);
+    textAlign(CENTER, CENTER);
+    text(storetext, 30, 30, width - 30, height - 30);
+    textAlign(LEFT, BASELINE);
+  }
 }

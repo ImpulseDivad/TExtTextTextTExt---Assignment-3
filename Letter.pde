@@ -10,7 +10,7 @@ class Letter {
     this.xPosition = xPosition;
     this.yPosition = yPosition;
     letterColor = color( int(random(150,250)), int(random(50)), int(random(150,200)));
-    textsize = int(random(20, 50));
+    textsize = 50;
  }
  
  void drawLetter(){

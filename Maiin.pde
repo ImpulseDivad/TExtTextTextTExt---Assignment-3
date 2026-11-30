@@ -22,11 +22,11 @@ void draw() {
     if (word.yPosition <= 30 || word.yPosition > height - 20) {
       dy = dy * -1;
     }    
-    word.drawWord();
-    word.drawLetters();
-    for (Letter letter : word.letters) {
-      letter.updateLetter();
-    }
+    // word.drawWord();
+    // word.drawLetters();
+    // for (Letter letter : word.letters) {
+    //   letter.updateLetter();
+    // }
     textfile.displayText();
   }
 

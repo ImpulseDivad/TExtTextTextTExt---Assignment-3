@@ -2,7 +2,6 @@ Word word;
 Envelope myEnvelope;
 PFont myFont;
 textfile_gret textfile;
-int state;  // this program has two states so far
 
 void setup() {
   size(600, 600);
@@ -11,7 +10,6 @@ void setup() {
   word = new Word("Epic", width/2, height/2);
   textfile = new textfile_gret();
   myEnvelope = new Envelope(width/2, height/2, 300, 200);
-  state = 0;  // the initial stat is 0
 }
 int dy = 1;
 
@@ -22,16 +20,13 @@ void draw() {
     if (word.yPosition <= 30 || word.yPosition > height - 20) {
       dy = dy * -1;
     }    
-    // word.drawWord();
-    // word.drawLetters();
-    // for (Letter letter : word.letters) {
-    //   letter.updateLetter();
-    // }
-    textfile.displayText();
+    if (myEnvelope.isOpen) {
+    textfile.displayText();}
   }
 
 
 void mouseClicked() { 
   myEnvelope.isOpen = !myEnvelope.isOpen;  
+  if (myEnvelope.isOpen) textfile.alpha = 0;
   }
 

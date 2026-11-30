@@ -24,7 +24,6 @@ class Envelope {
         fill(#FFFFFF);
         triangle(x - width / 2, y - height / 2 , x + width / 2, y - height / 2 , x, y - height); // Draw the open envelope reversed flap
         triangle(x - width / 2, y - height / 2 , x + width / 2, y - height / 2 , x, y); // Draw the envelope flap
-
     }
     }
 }   

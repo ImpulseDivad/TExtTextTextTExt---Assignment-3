@@ -22,13 +22,5 @@ class Letter {
    popMatrix();
  }
  
- void updateLetter(){
-    xPosition += random(-1, 1);
-    yPosition += random(-1, 1);
-    textsize += int(random(-1, 1));
-    if (textsize < 10) {
-      textsize = 10;
-    }
- }
  
 }

@@ -38,11 +38,5 @@ int letteroffset = 200;
   }
  }
  
- void updateWord(){
-  for(int i = 0; i< letters.length; i++) {
-      letters[i].updateLetter();
-    }
- }
- 
  
 }

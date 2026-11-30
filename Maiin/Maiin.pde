@@ -23,7 +23,6 @@ void draw() {
       dy = dy * -1;
     }    
     word.drawWord();
-    myEnvelope.isOpen = true;
     word.drawLetters();
     for (Letter letter : word.letters) {
       letter.updateLetter();
@@ -33,5 +32,6 @@ void draw() {
 
 
 void mouseClicked() { 
-    state = 1 - state;   // the state changes on mouse click
-}
+  myEnvelope.isOpen = !myEnvelope.isOpen;  
+  }
+

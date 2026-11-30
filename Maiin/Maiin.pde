@@ -7,12 +7,11 @@ void setup() {
   size(600, 600);
   myFont = createFont("DejaVu Sans Mono", 32);
   textFont(myFont);
-  word = new Word("Epic", width/2, height/2);
+  word = new Word("hello", width/2, height/2);
   textfile = new textfile_gret();
   myEnvelope = new Envelope(width/2, height/2, 300, 200);
 }
 int dy = 1;
-
 void draw() {
   background(210, 240, 200);
     myEnvelope.drawEnvelope();

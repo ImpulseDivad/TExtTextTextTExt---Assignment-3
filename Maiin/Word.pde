@@ -1,8 +1,8 @@
 class Word {
   
- String myWord;
- float xPosition, yPosition;
- Letter [] letters;
+String myWord;
+float xPosition, yPosition;
+Letter [] letters;
 int letteroffset = 200;
  Word (String word, float xPosition, float yPosition) {
     myWord = word;

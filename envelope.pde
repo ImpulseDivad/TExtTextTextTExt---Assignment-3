@@ -23,6 +23,7 @@ class Envelope {
         rect(x, y, width, height, 20); // Draw the envelope body with rounded corners
         fill(#FFFFFF);
         triangle(x - width / 2, y - height / 2 , x + width / 2, y - height / 2 , x, y - height); // Draw the open envelope reversed flap
+    //noote
     }
     }
 }

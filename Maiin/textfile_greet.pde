@@ -1,5 +1,5 @@
 class textfile_gret {
-  String[] storelines = loadStrings("text.txt"); // load  text from text.txt
+  String[] storelines = loadStrings(sketchPath("Data/text.txt"));
   String storetext = join(storelines, " "); //store all text in one big string
   void displayText() { 
     textSize(24);

@@ -28,15 +28,7 @@ void draw() {
     for (int i = 0; i < word.length; i++) {
       word[i].drawWord();
     }
-    for (int i = 0; i < word.length; i++) {
-      word[i].yPosition -= dy;
-      if (word[i].yPosition <= 30 || word[i].yPosition > height - 20) {
-      dy = dy * -1;
-      for (int u = 0; u < word.length; u++) {
-        word[u].colour = color(random(255), random(255), random(255));
-      }
-    } 
-    } 
+    moveWords();
   }
 }
 
@@ -48,3 +40,14 @@ void mouseDragged() {
   textfile.mouseDragged();
 }
 
+void moveWords() {
+  for (int i = 0; i < word.length; i++) {
+      word[i].yPosition -= dy;
+      if (word[i].yPosition <= 30 || word[i].yPosition > height - 20) {
+      dy = dy * -1;
+      for (int u = 0; u < word.length; u++) {
+        word[u].colour = color(random(255), random(255), random(255));
+      }
+    } 
+    } 
+}

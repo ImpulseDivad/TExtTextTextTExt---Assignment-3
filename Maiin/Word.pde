@@ -11,7 +11,7 @@ color colour = color(200, 10, 200);
     this.yPosition = yPosition;
     letters = new Letter [myWord.length()];
     
-    // split te word in an array of the individual letters
+    // split the word in an array of the individual letters
     for(int i = 0; i< letters.length; i++) {
       letters[i] = new Letter (myWord.charAt(i), width/2 + i * 20 - 50, height/2);
     }
@@ -31,12 +31,6 @@ color colour = color(200, 10, 200);
    for(int i = 0; i< letters.length; i++) {
       letters[i].drawLetter();
     } 
- }
- void letterFall() {
-  for (int i = 0; i < letters.length; i++) {
-    yPosition += random(1, 5);
-    xPosition += random(-2, 2);
-  }
  }
  
 }

@@ -39,7 +39,4 @@ color colour = color(200, 10, 200);
   }
  }
  
- void mouseHover {
-  if mouseX
-}
 }

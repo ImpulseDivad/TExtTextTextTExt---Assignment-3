@@ -17,16 +17,12 @@ int dy = 1;
 
 void draw() {
   background(210, 240, 200);
-  switch(state) {      // here a case distinction using a switch instruction
-  case 0:
     myEnvelope.drawEnvelope();
     word.yPosition -= dy;
     if (word.yPosition <= 30 || word.yPosition > height - 20) {
       dy = dy * -1;
     }    
     word.drawWord();
-    break;
-  case 1:
     myEnvelope.isOpen = true;
     word.drawLetters();
     for (Letter letter : word.letters) {
@@ -34,7 +30,7 @@ void draw() {
     }
     textfile.displayText();
   }
-}
+
 
 void mouseClicked() { 
     state = 1 - state;   // the state changes on mouse click

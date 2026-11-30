@@ -4,6 +4,7 @@ String myWord;
 float xPosition, yPosition;
 Letter [] letters;
 int letteroffset = 200;
+color colour = color(200, 10, 200);
  Word (String word, float xPosition, float yPosition) {
     myWord = word;
     this.xPosition = xPosition;
@@ -19,7 +20,7 @@ int letteroffset = 200;
  void drawWord(){
    pushMatrix();
    translate(xPosition, yPosition);
-   fill(200,10,200);
+   fill(colour);
    textSize(35);
    textAlign(CENTER, BOTTOM);
    text(myWord, 0,0);
@@ -38,5 +39,7 @@ int letteroffset = 200;
   }
  }
  
- 
+ void mouseHover {
+  if mouseX
+}
 }

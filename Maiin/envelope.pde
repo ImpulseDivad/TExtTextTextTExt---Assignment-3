@@ -11,19 +11,18 @@ class Envelope {
     }
 
     void drawEnvelope() {
-    if (!isOpen) {
+        if (!isOpen) {
         fill(envelopeColor);
         rectMode(CENTER);
-        rect(x, y, width, height, 20); // Draw the envelope body with rounded corners
+        rect(x, y, width, height, 0,0,20,20); // Draw the envelope body with rounded corners
         triangle(x - width / 2, y - height / 2 , x + width / 2, y - height / 2 , x, y); // Draw the envelope flap
     }
     else {
         fill(envelopeColor);
         rectMode(CENTER);
-        rect(x, y, width, height, 0,0,20,20); // Draw the envelope body with rounded corners
+        rect(x, y, width, height, 100); // Draw the envelope body with rounded corners
         fill(#FFFFFF);
         triangle(x - width / 2, y - height / 2 , x + width / 2, y - height / 2 , x, y - height); // Draw the open envelope reversed flap
-        triangle(x - width / 2, y - height / 2 , x + width / 2, y - height / 2 , x, y); // Draw the envelope flap
-        }
+    }
     }
 }   
